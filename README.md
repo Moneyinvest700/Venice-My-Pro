@@ -1,10 +1,10 @@
 # Venice My Pro
 
-[**Download the Android APK · 1.11 MB**](https://github.com/Moneyinvest700/Venice-My-Pro/raw/refs/heads/main/Venice-My-Pro.apk)
+[**Download Android APK 2.1.1 · 15.4 KB**](https://github.com/Moneyinvest700/Venice-My-Pro/raw/refs/heads/main/Venice-My-Pro-2.1.1.apk)
 
-Package ID `com.modmeme.veniceai`
+Package ID `app.moneyinvest700.venicemypro`
 
-This third-party APK has not been independently verified. The download does not include a paid subscription.
+Android 7+. Unofficial test build. If the home page returns a server error, the app tries chat once. Use Browser if the issue persists. This build installs separately from the original Venice AI app. It cannot update test build 2.1 in place. The download does not include a paid subscription.
 
 SHA-256  
-`05a71d783bfe22661f22ed290f45dcce4c0c3abce2f841ca20b64deb11be8bbc`
+`280ebf8b07eea0c4133f0b2e3fa8b61ceb53e947f24c01945c2e51b5d1477e64`
